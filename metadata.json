@@ -1,0 +1,6 @@
+{
+  "name": "KINGMART",
+  "description": "India's Multi-Vendor E-Commerce Marketplace - Shop Electronics, Fashion, Mobiles, Home, Beauty & more.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
